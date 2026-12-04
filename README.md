@@ -1,2 +1,3 @@
 # GitRepoDemo
 This is my first git repository.
+Author :jay kumar khare
